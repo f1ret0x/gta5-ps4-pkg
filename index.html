@@ -16,70 +16,37 @@ body {
 }
 
 header {
-  height:75px;
-  padding:0 7%;
+  padding:22px 7%;
   display:flex;
-  align-items:center;
   justify-content:space-between;
   background:#080808;
-  border-bottom:1px solid #d5a52c;
+  border-bottom:2px solid #d5a52c;
 }
 
 .logo {
-  font-size:22px;
-  font-weight:900;
-  letter-spacing:2px;
   color:#e7b638;
-}
-
-.nav {
-  color:#aaa;
-  font-size:12px;
+  font-size:21px;
+  font-weight:900;
   letter-spacing:2px;
 }
 
 .hero {
-  min-height:510px;
+  min-height:480px;
   display:flex;
   align-items:center;
   justify-content:center;
   text-align:center;
-  padding:65px 20px;
-  position:relative;
-  overflow:hidden;
+  padding:60px 20px;
   background:
-    linear-gradient(180deg,#08080a55,#090a0d 100%),
-    radial-gradient(ellipse at 50% 70%,#d98a32 0%,#79452d 22%,#252238 55%,#090a0d 85%);
-}
-
-.hero:before {
-  content:"";
-  position:absolute;
-  inset:0;
-  opacity:.35;
-  background:
-    linear-gradient(90deg,transparent 15%,#08080a 50%,transparent 85%),
-    repeating-linear-gradient(90deg,transparent 0 70px,#171722 71px 75px);
-}
-
-.hero-content {
-  position:relative;
-  z-index:1;
-}
-
-.eyebrow {
-  color:#e9b738;
-  letter-spacing:5px;
-  font-size:12px;
-  font-weight:bold;
+    linear-gradient(#0008,#090a0d),
+    url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
 }
 
 .hero h1 {
-  font-size:clamp(43px,8vw,85px);
-  font-weight:1000;
+  font-size:clamp(42px,8vw,85px);
+  text-shadow:4px 5px #000;
   margin:20px 0;
-  text-shadow:4px 5px 0 #000;
-  letter-spacing:-3px;
 }
 
 .hero h1 span { color:#e9b738; }
@@ -87,11 +54,10 @@ header {
 .hero p {
   color:#ddd;
   letter-spacing:3px;
-  font-size:13px;
 }
 
 .container {
-  width:min(950px,92%);
+  width:min(900px,92%);
   margin:35px auto;
 }
 
@@ -99,22 +65,18 @@ header {
   background:linear-gradient(145deg,#191a1d,#101114);
   border:1px solid #38332a;
   border-radius:12px;
-  padding:30px;
+  padding:28px;
   margin-bottom:22px;
-  box-shadow:0 12px 40px #0008;
 }
 
 .section-title {
   color:#e9b738;
-  font-size:13px;
+  font-size:12px;
   letter-spacing:3px;
   margin-bottom:20px;
 }
 
-.game-title {
-  font-size:29px;
-  margin-bottom:12px;
-}
+h2 { margin-bottom:15px; }
 
 .description {
   color:#aaa;
@@ -148,18 +110,16 @@ header {
 .stat {
   padding:17px;
   background:#222327;
-  border-radius:7px;
   border-left:3px solid #d5a52c;
+  border-radius:6px;
+  overflow-wrap:anywhere;
 }
 
 .stat small {
   display:block;
   color:#999;
-  font-size:11px;
   margin-bottom:8px;
 }
-
-.stat strong { font-size:16px; }
 
 .download {
   display:block;
@@ -192,10 +152,7 @@ header {
   border:1px solid #e9b738;
   border-radius:5px;
   text-decoration:none;
-  font-weight:bold;
 }
-
-.credit a:hover { background:#3a3320; }
 
 .warning {
   color:#d5b66b;
@@ -209,7 +166,7 @@ header {
 }
 
 footer {
-  padding:30px 15px;
+  padding:30px;
   text-align:center;
   background:#080808;
   color:#777;
@@ -219,7 +176,6 @@ footer {
 }
 
 @media(max-width:500px) {
-  .nav { display:none; }
   .stats { grid-template-columns:1fr; }
   .card { padding:20px; }
 }
@@ -230,12 +186,12 @@ footer {
 
 <header>
   <div class="logo">F1RET0X DOWNLOADS</div>
-  <div class="nav">PS4 GAME LIBRARY</div>
+  <span>PS4 LIBRARY</span>
 </header>
 
 <section class="hero">
-  <div class="hero-content">
-    <div class="eyebrow">WELCOME TO LOS SANTOS</div>
+  <div>
+    <p>WELCOME TO LOS SANTOS</p>
     <h1>GRAND THEFT<br><span>AUTO V</span></h1>
     <p>PLAYSTATION 4 • GAME INFORMATION</p>
   </div>
@@ -243,85 +199,102 @@ footer {
 
 <main class="container">
 
-  <section class="card">
-    <div class="section-title">FEATURED GAME / PS4</div>
+<section class="card">
 
-    <h2 class="game-title">Grand Theft Auto V</h2>
+  <div class="section-title">FEATURED GAME / PS4</div>
 
-    <p class="description">
-      Explore Los Santos in Grand Theft Auto V.
-      Check out the game information and file details below.
-    </p>
+  <h2>Grand Theft Auto V</h2>
 
-    <div class="badges">
-      <span class="badge">PS4</span>
-      <span class="badge">USA [US]</span>
-      <span class="badge">ENGLISH [EN]</span>
-      <span class="badge">VERSION 1.52</span>
+  <p class="description">
+    Grand Theft Auto V for PlayStation 4.
+    Check out the game details below.
+  </p>
+
+  <div class="badges">
+    <span class="badge">PS4</span>
+    <span class="badge">USA [US]</span>
+    <span class="badge">ENGLISH [EN]</span>
+    <span class="badge">VERSION 1.52</span>
+  </div>
+
+  <div class="stats">
+
+    <div class="stat">
+      <small>FILE NAME</small>
+      <strong>Grand Theft Auto V - [US] [EN] [1.52].pkg</strong>
     </div>
 
-    <div class="stats">
-      <div class="stat">
-        <small>FILE NAME</small>
-        <strong>Grand Theft Auto V</strong>
-      </div>
-
-      <div class="stat">
-        <small>FILE SIZE</small>
-        <strong>86.7 GB</strong>
-      </div>
-
-      <div class="stat">
-        <small>FORMAT</small>
-        <strong>PKG</strong>
-      </div>
-
-      <div class="stat">
-        <small>PLATFORM</small>
-        <strong>PlayStation 4</strong>
-      </div>
+    <div class="stat">
+      <small>FILE SIZE</small>
+      <strong>86.7 GB</strong>
     </div>
 
-    <a class="download" href="https://store.playstation.com/">
-      VIEW OFFICIAL GAME
-    </a>
-
-    <div class="warning">
-      UNOFFICIAL WEBSITE: This is a community project by
-      F1RET0X DOWNLOADS. Not affiliated with Rockstar Games
-      or Sony Interactive Entertainment. The displayed file
-      size is informational and is not independently verified.
+    <div class="stat">
+      <small>FORMAT</small>
+      <strong>PKG</strong>
     </div>
-  </section>
 
-  <section class="card">
-    <div class="section-title">USB STORAGE INFORMATION</div>
-    <h2 class="game-title">PS4 USB STORAGE</h2>
+    <div class="stat">
+      <small>PLATFORM</small>
+      <strong>PlayStation 4</strong>
+    </div>
 
-    <p class="description">
-      Learn how to use compatible USB extended storage
-      with your PlayStation 4 console.
-    </p>
+  </div>
 
-    <a class="download"
-       href="https://www.playstation.com/en-us/support/hardware/ps4-external-hdd-support/">
-       VIEW SONY USB GUIDE
-    </a>
-  </section>
+  <!-- Replace with an authorized download URL -->
+  <a class="download"
+     href="YOUR_AUTHORIZED_DOWNLOAD_URL"
+     target="_blank"
+     rel="noopener noreferrer">
+     DOWNLOAD FILE ↓
+  </a>
 
-  <section class="card credit">
-    <div class="section-title">SPECIAL THANKS</div>
-    <h2>F1RET0X</h2>
-    <p class="description">
-      Credits and creator information.
-    </p>
+  <div class="warning">
+    UNOFFICIAL COMMUNITY WEBSITE.
+    F1RET0X DOWNLOADS is not affiliated with
+    Rockstar Games or Sony Interactive Entertainment.
+    File size is provided for information.
+  </div>
 
-    <a href="https://x.com/f1ret0x"
-       target="_blank"
-       rel="noopener noreferrer">
-       VISIT @F1RET0X ON X ↗
-    </a>
-  </section>
+</section>
+
+<section class="card">
+
+  <div class="section-title">USB STORAGE INFORMATION</div>
+
+  <h2>PS4 USB STORAGE</h2>
+
+  <p class="description">
+    Learn about compatible USB extended storage
+    for your PlayStation 4.
+  </p>
+
+  <br>
+
+  <a class="download"
+     href="https://www.playstation.com/en-us/support/hardware/ps4-external-hdd-support/">
+     VIEW USB STORAGE GUIDE
+  </a>
+
+</section>
+
+<section class="card credit">
+
+  <div class="section-title">SPECIAL THANKS</div>
+
+  <h2>F1RET0X</h2>
+
+  <p class="description">
+    Credits and creator information.
+  </p>
+
+  <a href="https://x.com/f1ret0x"
+     target="_blank"
+     rel="noopener noreferrer">
+     VISIT @F1RET0X ON X ↗
+  </a>
+
+</section>
 
 </main>
 
